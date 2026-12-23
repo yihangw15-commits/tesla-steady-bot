@@ -1,0 +1,5 @@
+.env
+trade_state.json
+__pycache__/
+*.pyc
+output/
